@@ -1,0 +1,13 @@
+# Exclude unreadable/unstable path in OneDrive workspace
+AI-Workshop/openAI/
+
+# Avoid nested repository metadata from being tracked as part of parent repo
+AI-Workshop/OpenAITutorial/.git/
+
+# Common local/build artifacts
+**/.vs/
+**/bin/
+**/obj/
+**/node_modules/
+*.user
+*.suo
